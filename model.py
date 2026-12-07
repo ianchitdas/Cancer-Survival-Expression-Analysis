@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 from torchvision import models
 
-# 1. Load pretrained ResNet-50
+
 weights = models.ResNet50_Weights.DEFAULT
 model = models.resnet50(weights=weights)
 
